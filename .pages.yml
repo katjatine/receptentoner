@@ -1,0 +1,159 @@
+# Configuratie van de webeditor Pages CMS (app.pagescms.org).
+# Hiermee past Babette de workshops en recepten aan zonder code. De site zelf leest dit bestand niet:
+# ze leest inhoud/workshops/*.json. Elk veld dat in die bestanden staat, moet hier ook staan, anders kan
+# Pages CMS het bij het opslaan weglaten.
+
+settings:
+  content:
+    merge: true
+  commit:
+    identity: user
+
+media:
+  - name: afbeeldingen
+    label: Afbeeldingen
+    input: public/afbeeldingen
+    output: /afbeeldingen
+    extensions: [png, jpg, jpeg, webp]
+    rename: safe
+
+content:
+  - name: workshops
+    label: Workshops
+    type: collection
+    path: inhoud/workshops
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: naam_nl
+      fields: [naam_nl, actief, volgorde]
+      sort: [volgorde, naam_nl]
+      default:
+        sort: volgorde
+        order: asc
+    fields:
+      - name: naam_nl
+        label: Naam (Nederlands)
+        type: string
+        required: true
+        description: "Bij een nieuwe workshop wordt dit ook de link, bv. 'GoodCook' wordt …/#/goodcook. Achteraf de naam veranderen verandert de link niet."
+      - name: naam_fr
+        label: Naam (Frans)
+        type: string
+        description: Leeg laten als de naam in beide talen dezelfde is.
+      - name: actief
+        label: Toon op het startscherm
+        type: boolean
+        default: true
+        description: Uitvinken als de workshop tijdelijk niet gegeven wordt. De rechtstreekse link blijft werken.
+      - name: volgorde
+        label: Volgorde op het startscherm
+        type: number
+        default: 99
+        description: "1 staat eerst, dan 2, enzovoort."
+      - name: logo_nl
+        label: Logo
+        type: image
+        required: true
+        options:
+          media: afbeeldingen
+      - name: logo_fr
+        label: Logo in het Frans (als het anders is)
+        type: image
+        description: Alleen invullen als er een apart Frans logo is. Op het startscherm staan dan beide logo's onder elkaar.
+        options:
+          media: afbeeldingen
+      - name: min_tafels
+        label: Minimum aantal tafels
+        type: number
+        default: 3
+        required: true
+        options:
+          min: 1
+          max: 12
+      - name: max_tafels
+        label: Maximum aantal tafels
+        type: number
+        default: 5
+        required: true
+        description: "Er komt een knop voor elk aantal van minimum tot maximum. Bij het openen staat het maximum aan."
+        options:
+          min: 1
+          max: 12
+      - name: stijl
+        label: Stijl
+        type: object
+        description: "De eigen stijl van de workshop in de klas en bij het verdelen. Haal kleuren en lettertype uit de receptkaarten in Canva. Leeg laten geeft de GoodPlanet-stijl."
+        fields:
+          - name: lettertype
+            label: Lettertype van de namen
+            type: select
+            options:
+              values:
+                - { value: "Amatic SC", label: "Amatic SC (handgeschreven, GoodPlanet)" }
+                - { value: "Bebas Neue", label: "Bebas Neue (smal, hoofdletters, zoals GoodCook)" }
+                - { value: "Fredoka", label: "Fredoka (rond, zoals GoodStart)" }
+                - { value: "MedievalSharp", label: "MedievalSharp (ridders, zoals GoodCook Quest)" }
+                - { value: "Montserrat", label: "Montserrat (strak, hoofdletters, zoals Kleine Stap Slimme Hap)" }
+          - name: achtergrond
+            label: Achtergrondkleur
+            type: string
+            description: "Een lichte kleur, zodat foto's en namen goed leesbaar blijven."
+            pattern:
+              regex: '^#[0-9A-Fa-f]{6}$'
+              message: "Een kleurcode zoals #F7A31C (in Canva: klik op een kleur, de code staat erbij)"
+          - name: tekstkleur
+            label: Kleur van de namen
+            type: string
+            description: "Een donkere kleur."
+            pattern:
+              regex: '^#[0-9A-Fa-f]{6}$'
+              message: "Een kleurcode zoals #F7A31C (in Canva: klik op een kleur, de code staat erbij)"
+          - name: patroon
+            label: Patroon op de achtergrond
+            type: select
+            options:
+              values:
+                - { value: geen, label: Geen }
+                - { value: stippen, label: "Stippen (zoals GoodCook)" }
+                - { value: perkament, label: "Perkament (zoals GoodCook Quest)" }
+                - { value: ruitjesrand, label: "Gestreepte rand in de eerste twee tafelkleuren (zoals Kleine Stap Slimme Hap)" }
+          - name: tafelkleuren
+            label: Kleuren van de tafels
+            type: string
+            list: true
+            description: "Eén kleur per tafel: tafel 1 krijgt de eerste, tafel 2 de tweede … Neem de kleuren van de kaarten. Zijn er minder kleuren dan tafels, dan begint het opnieuw."
+            pattern:
+              regex: '^#[0-9A-Fa-f]{6}$'
+              message: "Een kleurcode zoals #F7A31C (in Canva: klik op een kleur, de code staat erbij)"
+      - name: recepten
+        label: Recepten
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {titel_nl}"
+        description: Versleep de recepten om de volgorde te veranderen. Klik op een recept om het te openen.
+        fields:
+          - name: titel_nl
+            label: Naam (Nederlands)
+            type: string
+            required: true
+          - name: titel_fr
+            label: Naam (Frans)
+            type: string
+            description: Leeg laten als de naam in beide talen dezelfde is.
+          - name: alleen
+            label: Alleen in deze taal
+            type: select
+            description: "Leeg laten als het recept in beide talen gemaakt wordt. Kies NL of FR als het alleen in de Nederlandse of alleen in de Franse workshop zit."
+            options:
+              values:
+                - { value: nl, label: Alleen in het Nederlands }
+                - { value: fr, label: Alleen in het Frans }
+          - name: foto
+            label: Foto van het gerecht
+            type: image
+            description: "Een foto zonder titel of logo's erop: de naam staat er in de klas groot onder. In Canva: download de receptkaart en snij de foto bij, of download de foto zelf. Liefst liggend of vierkant."
+            options:
+              media: afbeeldingen

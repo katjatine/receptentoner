@@ -1,0 +1,76 @@
+{
+  "naam_nl": "GoodCook",
+  "naam_fr": "GoodCook",
+  "actief": true,
+  "volgorde": 2,
+  "logo_nl": "/afbeeldingen/goodcook/logo-nl.png",
+  "logo_fr": "",
+  "min_tafels": 3,
+  "max_tafels": 5,
+  "stijl": {
+    "lettertype": "Bebas Neue",
+    "achtergrond": "#FFF6E5",
+    "tekstkleur": "#2B2B2B",
+    "patroon": "geen",
+    "tafelkleuren": [
+      "#F7A31C",
+      "#B2D335",
+      "#C5A9D1",
+      "#EF2C21",
+      "#6EC1EA",
+      "#F9A22F"
+    ]
+  },
+  "recepten": [
+    {
+      "titel_nl": "Appel-lollies",
+      "titel_fr": "Sucettes de pommes",
+      "foto": "/afbeeldingen/goodcook/02-appel-lollies.jpg"
+    },
+    {
+      "titel_nl": "Eenhoorndip",
+      "titel_fr": "Trempette de licorne",
+      "foto": "/afbeeldingen/goodcook/03-eenhoorndip.jpg"
+    },
+    {
+      "titel_nl": "Kampioenenwraps",
+      "titel_fr": "Wraps de champion",
+      "foto": "/afbeeldingen/goodcook/04-kampioenenwraps.jpg"
+    },
+    {
+      "titel_nl": "Power pesto",
+      "titel_fr": "Power pesto",
+      "foto": "/afbeeldingen/goodcook/05-power-pesto.jpg"
+    },
+    {
+      "titel_nl": "Piratendip",
+      "titel_fr": "Trempette de pirate",
+      "foto": "/afbeeldingen/goodcook/06-piratendip.jpg"
+    },
+    {
+      "titel_nl": "Heldendip",
+      "titel_fr": "Trempette de héros",
+      "foto": "/afbeeldingen/goodcook/07-heldendip.jpg"
+    },
+    {
+      "titel_nl": "Power-dip",
+      "titel_fr": "Powerdip",
+      "foto": "/afbeeldingen/goodcook/08-power-dip.jpg"
+    },
+    {
+      "titel_nl": "Sneeuwwit broodbeleg",
+      "titel_fr": "Tartinade de neige",
+      "foto": "/afbeeldingen/goodcook/09-sneeuwwit-broodbeleg.jpg"
+    },
+    {
+      "titel_nl": "Wonder-worteldip",
+      "titel_fr": "Dip de carottes",
+      "foto": "/afbeeldingen/goodcook/10-wonder-worteldip.jpg"
+    },
+    {
+      "titel_nl": "Erwtentapenade met munt",
+      "titel_fr": "Tapenade de petits pois à la menthe",
+      "foto": "/afbeeldingen/goodcook/11-erwtentapenade-met-munt.jpg"
+    }
+  ]
+}

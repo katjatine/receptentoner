@@ -1,0 +1,61 @@
+{
+  "naam_nl": "Kleine Stap Slimme Hap",
+  "naam_fr": "Cap Collation",
+  "actief": true,
+  "volgorde": 4,
+  "logo_nl": "/afbeeldingen/kleine-stap-slimme-hap/logo-nl.png",
+  "logo_fr": "/afbeeldingen/kleine-stap-slimme-hap/logo-fr.png",
+  "min_tafels": 3,
+  "max_tafels": 6,
+  "stijl": {
+    "lettertype": "Montserrat",
+    "achtergrond": "#FFFDF7",
+    "tekstkleur": "#3A3A3A",
+    "patroon": "ruitjesrand",
+    "tafelkleuren": [
+      "#F08F2A",
+      "#79BDDF",
+      "#E9B949",
+      "#8CC63D",
+      "#E2707A",
+      "#9C8ADE"
+    ]
+  },
+  "recepten": [
+    {
+      "titel_nl": "Herfstrolletjes",
+      "titel_fr": "Roulés d'automne",
+      "foto": "/afbeeldingen/kleine-stap-slimme-hap/01-herfstrolletjes.jpg"
+    },
+    {
+      "titel_nl": "Kleurige leeuw",
+      "titel_fr": "Lion coloré",
+      "foto": "/afbeeldingen/kleine-stap-slimme-hap/02-kleurrige-leeuw.jpg"
+    },
+    {
+      "titel_nl": "Leeuwendip",
+      "titel_fr": "Dip du lion",
+      "foto": "/afbeeldingen/kleine-stap-slimme-hap/03-leeuwendip.jpg"
+    },
+    {
+      "titel_nl": "Appel-pinda-lollies",
+      "titel_fr": "Sucettes pomme-cacahuète",
+      "foto": "/afbeeldingen/kleine-stap-slimme-hap/04-appel-pinda-lollies.jpg"
+    },
+    {
+      "titel_nl": "Chocoballetjes (met noten)",
+      "titel_fr": "Boules au chocolat (avec fruits à coque)",
+      "foto": "/afbeeldingen/kleine-stap-slimme-hap/05-chocoballetjes-met-noten.jpg"
+    },
+    {
+      "titel_nl": "Verrassingsballetjes (zonder noten)",
+      "titel_fr": "Boules surprises (sans fruits à coque)",
+      "foto": "/afbeeldingen/kleine-stap-slimme-hap/06-verrassingsballetjes-zonder-noten.jpg"
+    },
+    {
+      "titel_nl": "Appeldonuts",
+      "titel_fr": "Donuts aux pommes",
+      "foto": "/afbeeldingen/kleine-stap-slimme-hap/07-appeldonuts.jpg"
+    }
+  ]
+}

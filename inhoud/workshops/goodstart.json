@@ -1,0 +1,83 @@
+{
+  "naam_nl": "GoodStart",
+  "naam_fr": "GoodStart",
+  "actief": true,
+  "volgorde": 1,
+  "logo_nl": "/afbeeldingen/goodstart/logo-nl.png",
+  "logo_fr": "",
+  "min_tafels": 3,
+  "max_tafels": 5,
+  "stijl": {
+    "lettertype": "Fredoka",
+    "achtergrond": "#EAF6FD",
+    "tekstkleur": "#24506B",
+    "patroon": "geen",
+    "tafelkleuren": [
+      "#8BCDF0",
+      "#EAC885",
+      "#F89B79",
+      "#8CC63D",
+      "#CCA07D",
+      "#B9A6DE"
+    ]
+  },
+  "recepten": [
+    {
+      "titel_nl": "Fruitig potje",
+      "titel_fr": "Bol de fruits",
+      "foto": "/afbeeldingen/goodstart/01-fruitig-potje.jpg"
+    },
+    {
+      "titel_nl": "Granolamix",
+      "titel_fr": "Granolamix",
+      "foto": "/afbeeldingen/goodstart/02-granolamix.jpg"
+    },
+    {
+      "titel_nl": "Appel-pindafeest",
+      "titel_fr": "Festin de pommes et de cacahuètes",
+      "foto": "/afbeeldingen/goodstart/03-appel-pindafeest.jpg"
+    },
+    {
+      "titel_nl": "Broodje balans",
+      "titel_fr": "Toast équilibre",
+      "foto": "/afbeeldingen/goodstart/04-broodje-balans.jpg"
+    },
+    {
+      "titel_nl": "Hummus heldendip",
+      "titel_fr": "Houmous du héros",
+      "foto": "/afbeeldingen/goodstart/05-hummus-heldendip.jpg"
+    },
+    {
+      "titel_nl": "Appeltaartkom",
+      "titel_fr": "Smoothie aux pommes",
+      "foto": "/afbeeldingen/goodstart/06-appeltaartkom.jpg"
+    },
+    {
+      "titel_nl": "Plantaardige cacaomelk",
+      "titel_fr": "Lait végétal au cacao",
+      "alleen": "fr",
+      "foto": "/afbeeldingen/goodstart/10-lait-vegetal-au-cacao.jpg"
+    },
+    {
+      "titel_nl": "Energieballetjes",
+      "titel_fr": "Boules d'énergie",
+      "foto": "/afbeeldingen/goodstart/07-energieballetjes.jpg"
+    },
+    {
+      "titel_nl": "Energiesmeersel",
+      "titel_fr": "Tartinade d'énergie",
+      "alleen": "fr",
+      "foto": "/afbeeldingen/goodstart/07-energieballetjes.jpg"
+    },
+    {
+      "titel_nl": "Krachtsmeersel",
+      "titel_fr": "Tartinade choco",
+      "foto": "/afbeeldingen/goodstart/08-krachtsmeersel.jpg"
+    },
+    {
+      "titel_nl": "Romige kruidendip",
+      "titel_fr": "Dip crémeux aux herbes",
+      "foto": "/afbeeldingen/goodstart/09-romige-kruidendip.jpg"
+    }
+  ]
+}

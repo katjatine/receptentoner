@@ -1,0 +1,61 @@
+{
+  "naam_nl": "GoodCook Quest",
+  "naam_fr": "GoodCook Quest",
+  "actief": true,
+  "volgorde": 3,
+  "logo_nl": "/afbeeldingen/goodcook-quest/logo-nl.png",
+  "logo_fr": "",
+  "min_tafels": 3,
+  "max_tafels": 5,
+  "stijl": {
+    "lettertype": "Fredoka",
+    "achtergrond": "#FFF7E8",
+    "tekstkleur": "#3A2A1E",
+    "patroon": "geen",
+    "tafelkleuren": [
+      "#FF5A5A",
+      "#5FB3E2",
+      "#8CC63D",
+      "#F5C400",
+      "#D40000",
+      "#1B2F9E"
+    ]
+  },
+  "recepten": [
+    {
+      "titel_nl": "Drakenthee",
+      "titel_fr": "Thé du dragon",
+      "foto": "/afbeeldingen/goodcook-quest/01-drakenthee.jpg"
+    },
+    {
+      "titel_nl": "Linzen spread",
+      "titel_fr": "Tartinade aux lentilles",
+      "foto": "/afbeeldingen/goodcook-quest/02-linzen-spread.jpg"
+    },
+    {
+      "titel_nl": "Plantaardige mayo",
+      "titel_fr": "Mayonnaise végétale",
+      "foto": "/afbeeldingen/goodcook-quest/03-plantaardige-mayo.jpg"
+    },
+    {
+      "titel_nl": "Verrassingsballetjes (zonder noten)",
+      "titel_fr": "Boules surprises (sans noix ni cacahuètes)",
+      "foto": "/afbeeldingen/goodcook-quest/04-verrassingsballetjes-zonder-noten.jpg"
+    },
+    {
+      "titel_nl": "Verrassingsballetjes (met noten)",
+      "titel_fr": "Boules d'énergie (avec noix et cacahuètes)",
+      "foto": "/afbeeldingen/goodcook-quest/05-verrassingsballetjes-met-noten.jpg"
+    },
+    {
+      "titel_nl": "Superschild",
+      "titel_fr": "Super bouclier",
+      "foto": "/afbeeldingen/goodcook-quest/06-superschild.jpg"
+    },
+    {
+      "titel_nl": "Vlammende limonade",
+      "titel_fr": "Limonade flamboyante",
+      "foto": "/afbeeldingen/goodcook-quest/07-vlammende-limonade.jpg"
+    }
+  ]
+}
